@@ -1,0 +1,10 @@
+node_modules/
+dist-update/
+.expo/
+ios-build*.log
+
+# local scratch
+dist-check/
+dist-web/
+dist-update/
+ios-build.log

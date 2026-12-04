@@ -1,0 +1,34 @@
+{
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "channel": "preview",
+      "distribution": "internal",
+      "ios": {
+        "simulator": false
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "channel": "production"
+    }
+  },
+  "cli": {
+    "appVersionSource": "remote",
+    "version": ">= 27.11.0"
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6839720865",
+        "appleTeamId": "3HQ6R7A7J6",
+        "ascApiKeyPath": "../harmony/credentials/AuthKey_B78FQZ5DSK.p8",
+        "ascApiKeyId": "B78FQZ5DSK",
+        "ascApiKeyIssuerId": "51984b8f-19ed-4157-9d2e-68f4f0f751be"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#315b7d",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "package": "com.mohaboud.budgettracker"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "66568884-3998-4a97-bb32-f7176e29b477"
+      }
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.mohaboud.budgettracker",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "supportsTablet": true
+    },
+    "name": "Budget Tracker",
+    "orientation": "portrait",
+    "owner": "mohabouds-team",
+    "scheme": "budgettracker",
+    "slug": "budget-tracker",
+    "userInterfaceStyle": "light",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/66568884-3998-4a97-bb32-f7176e29b477"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}

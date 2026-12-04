@@ -1,0 +1,45 @@
+{
+  "branchId": "01a218c9-1182-7e84-92b5-103716d94661",
+  "assets": {
+    "hMwXatT7YjV9RGBZGOU7DLOv63sYl5suzjM8ofOc47M": {
+      "fileSHA256": "qFpYkv-Ye9aZQ45Gp_GcvZ_Ry0KU3eDcFo2_DAcI5uA",
+      "bundleKey": "dd857e0d579d1b2422e098412545fe9e",
+      "contentType": "application/javascript",
+      "fileExtension": ".hbc",
+      "storageKey": "hMwXatT7YjV9RGBZGOU7DLOv63sYl5suzjM8ofOc47M"
+    },
+    "6Z4yoqxr4Uz4W1BPl-SYjpcCcFGpduCwFawMwVtP9uo": {
+      "fileSHA256": "-YOo4QmVPfIH6GbFw1MXKpxKA4KvIm_JWOWdGBpchO8",
+      "bundleKey": "99b37551f4aa59042f11f358964b8916",
+      "contentType": "application/javascript",
+      "fileExtension": ".hbc",
+      "storageKey": "6Z4yoqxr4Uz4W1BPl-SYjpcCcFGpduCwFawMwVtP9uo"
+    }
+  },
+  "missingBefore": [],
+  "uploaded": true,
+  "updates": [
+    {
+      "id": "01a2193f-c481-741e-8071-55a50af25e74",
+      "group": "e0c96f9e-9758-421c-a8b5-4910cd5ba7f9",
+      "platform": "android",
+      "runtimeVersion": "1.0.0",
+      "createdAt": "2026-11-26T19:05:39.201Z",
+      "message": "Budget Tracker v1: bills, expenses, credit cards, biweekly paycheck summary"
+    },
+    {
+      "id": "01a2193f-c481-7832-8988-9f480149bdfd",
+      "group": "e0c96f9e-9758-421c-a8b5-4910cd5ba7f9",
+      "platform": "ios",
+      "runtimeVersion": "1.0.0",
+      "createdAt": "2026-11-26T19:05:39.201Z",
+      "message": "Budget Tracker v1: bills, expenses, credit cards, biweekly paycheck summary"
+    }
+  ],
+  "channel": {
+    "id": "01a218c9-142e-7d50-9150-e68df4c94bef",
+    "name": "production",
+    "branchMapping": "{\"data\":[{\"branchId\":\"01a218c9-1182-7e84-92b5-103716d94661\",\"branchMappingLogic\":\"true\"}],\"version\":0}",
+    "isPaused": false
+  }
+}
